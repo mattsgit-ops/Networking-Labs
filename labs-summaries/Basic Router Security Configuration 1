@@ -1,1 +1,39 @@
+# Lab 01 – Basic Device Configuration
+
+## Objectives
+
+- Connect two Cisco routers.
+- Configure basic router settings.
+- Understand how password encryption works in Cisco IOS.
+
+## Lab Tasks
+
+1. Connect R1 and R2 using their GigabitEthernet0/0 interfaces.
+2. Configure the hostnames according to the network diagram (R1 and R2).
+3. Set the enable password on each router to `cisco`.
+4. View the password in the running configuration. Is it encrypted?
+5. Enable password encryption on each router.
+6. View the password in the running configuration. Is it encrypted?
+7. Disable password encryption on each router.
+8. View the password in the running configuration. Is it encrypted?
+
+## Key Concepts
+
+- Router hostname configuration
+- Enable password configuration
+- Running configuration
+- Password encryption using `service password-encryption`
+
+## Lab Files
+
+- Packet Tracer file: `Lab-01.pkt`
+- Network topology diagram: `Lab-01.png`
+
+## Observations and Results
+
+*Add screenshots and explanations of the configurations and observations made during the lab.*
+
+## What I Learned
+
+*Document what you learned about basic router configuration and password encryption.*
 
